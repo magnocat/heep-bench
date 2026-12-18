@@ -1,0 +1,5 @@
+# Core runtime uses 100% Python Standard Library for zero-friction reproducibility.
+# Development and automated verification dependencies (.venv):
+pytest>=8.0.0
+pytest-cov>=5.0.0
+ruff>=0.6.0

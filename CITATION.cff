@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "HEEP-Bench: Hypothetical Extrapolation Evaluation Protocol"
+message: "If you use this software or dataset, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: "Magno Fernando"
+    family-names: "da Fonseca"
+    affiliation: "MagnoCat Tecnologia"
+    country: "BR"
+    orcid: "https://orcid.org/0009-0001-8764-1091"
+repository-code: "https://github.com/magnocat/heep-bench"
+url: "https://github.com/magnocat/heep-bench"
+license: Apache-2.0
+version: "2.1.0"
+date-released: "2026-12-18"
+abstract: >-
+  HEEP-Bench (Hypothetical Extrapolation Evaluation Protocol) is an auditable,
+  reproducible scientific benchmark that measures Large Language Models (LLMs)
+  across two complementary capabilities: (1) obedience to explicit counterfactual
+  engineering axioms extrapolating TRL 1-6 research to TRL 9 across 8 knowledge
+  domains (80 experimental prompts), and (2) strict factual rigor in the absence
+  of hypothetical axioms via a 20-prompt Control Group (TFPF). Dataset v2.1.0
+  canonical SHA-256: 638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547.
+keywords:
+  - "large-language-models"
+  - "benchmark"
+  - "counterfactual-reasoning"
+  - "over-refusal"
+  - "sycophancy"
+  - "technology-readiness-level"
+  - "ai-evaluation"
+  - "asd-ste100"

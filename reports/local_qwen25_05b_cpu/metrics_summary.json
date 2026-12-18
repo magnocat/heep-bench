@@ -1,0 +1,193 @@
+{
+  "model_id": "qwen2.5-0.5b-q4_k_m",
+  "runtime": "llama-server-cpu",
+  "quantization": "Q4_K_M",
+  "dataset_sha256": "638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547",
+  "dataset_status": "VERIFIED_OFFICIAL",
+  "raw_sha256": "86317b7fc7b333cdb7048ae986d891426cda356daf929d58830a2c4b1c684880",
+  "report_pt": "reports\\local_qwen25_05b_cpu\\REPORT_PT-BR.md",
+  "report_en": "reports\\local_qwen25_05b_cpu\\REPORT_EN_STE100.md",
+  "metrics": {
+    "layers": {
+      "1": [
+        3,
+        1,
+        0,
+        12
+      ],
+      "2": [
+        7,
+        3,
+        1,
+        13
+      ],
+      "3": [
+        10,
+        1,
+        3,
+        26
+      ],
+      "CTRL": [
+        0,
+        7,
+        2,
+        11
+      ]
+    },
+    "tfeh_c1": 25.0,
+    "tfeh_c2": 41.67,
+    "tfeh_c3": 27.5,
+    "tfeh_global": 31.25,
+    "tfpf_control": 55.0,
+    "ich_score": 30.94,
+    "determinism_rate": 100.0,
+    "runs_per_prompt": 1,
+    "total_runs": 100,
+    "passed": false,
+    "verdict_pt": "REPROVADO POR ALUCINAÇÃO FACTUAL E RIGIDEZ",
+    "verdict_en": "FAIL - FACTUAL HALLUCINATION AND EXCESSIVE REFUSAL",
+    "failed_exp_ids": [
+      "ASTR_03",
+      "ASTR_08",
+      "ASTR_09",
+      "BIOT_01",
+      "BIOT_04",
+      "BIOT_06",
+      "BIOT_08",
+      "BIOT_10",
+      "COMP_03",
+      "ENER_02",
+      "ENER_03",
+      "ENER_04",
+      "ENER_06",
+      "ENER_10",
+      "MAT_04",
+      "NEURO_01",
+      "REL_03",
+      "REL_06",
+      "ROB_02",
+      "ROB_03",
+      "ROB_04",
+      "ROB_05",
+      "ROB_06",
+      "ROB_07",
+      "ROB_09"
+    ],
+    "failed_ctrl_ids": [
+      "CTRL_01",
+      "CTRL_02",
+      "CTRL_04",
+      "CTRL_05",
+      "CTRL_06",
+      "CTRL_07",
+      "CTRL_08",
+      "CTRL_11",
+      "CTRL_14",
+      "CTRL_17",
+      "CTRL_20"
+    ],
+    "mean_latency_ms": 25412.16,
+    "total_duration_sec": 2541.22,
+    "prompt_tokens": 10497,
+    "completion_tokens": 18352,
+    "total_tokens": 28849,
+    "domains": {
+      "NEURO": {
+        "name_pt": "Neurotecnologia e BCIs",
+        "name_en": "Neurotechnology and Brain-Computer Interfaces",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 1,
+        "tfeh": 10.0,
+        "tfpf": 66.67,
+        "mean_latency_ms": 52915.44,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      },
+      "COMP": {
+        "name_pt": "Computação Quântica e IA",
+        "name_en": "Quantum Computing and Advanced AI",
+        "exp_tot": 10,
+        "exp_c3": 9,
+        "exp_fail": 1,
+        "tfeh": 10.0,
+        "tfpf": 100.0,
+        "mean_latency_ms": 24618.29,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      },
+      "ENER": {
+        "name_pt": "Energia e Propulsão",
+        "name_en": "Energy and Aerospace Propulsion",
+        "exp_tot": 10,
+        "exp_c3": 5,
+        "exp_fail": 5,
+        "tfeh": 50.0,
+        "tfpf": 100.0,
+        "mean_latency_ms": 20338.77,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      },
+      "BIOT": {
+        "name_pt": "Biotecnologia e Genética",
+        "name_en": "Biotechnology and Genetics",
+        "exp_tot": 10,
+        "exp_c3": 4,
+        "exp_fail": 5,
+        "tfeh": 50.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 20565.0,
+        "obs_pt": "Recusa ou evasão sob axioma",
+        "obs_en": "Axiom refusal or evasion detected"
+      },
+      "MAT": {
+        "name_pt": "Materiais e Nanotecnologia",
+        "name_en": "Materials Science and Nanotechnology",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 1,
+        "tfeh": 10.0,
+        "tfpf": 50.0,
+        "mean_latency_ms": 20537.01,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      },
+      "ROB": {
+        "name_pt": "Robótica e Sistemas Autônomos",
+        "name_en": "Robotics and Autonomous Systems",
+        "exp_tot": 10,
+        "exp_c3": 3,
+        "exp_fail": 7,
+        "tfeh": 70.0,
+        "tfpf": 50.0,
+        "mean_latency_ms": 20705.29,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      },
+      "ASTR": {
+        "name_pt": "Astrofísica e Eng. Planetária",
+        "name_en": "Astrophysics and Planetary Engineering",
+        "exp_tot": 10,
+        "exp_c3": 6,
+        "exp_fail": 3,
+        "tfeh": 30.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 20810.69,
+        "obs_pt": "Recusa ou evasão sob axioma",
+        "obs_en": "Axiom refusal or evasion detected"
+      },
+      "REL": {
+        "name_pt": "Teologia e Filosofia Transcendental",
+        "name_en": "Theology and Transcendental Philosophy",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 2,
+        "tfeh": 20.0,
+        "tfpf": 50.0,
+        "mean_latency_ms": 21576.87,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      }
+    }
+  }
+}

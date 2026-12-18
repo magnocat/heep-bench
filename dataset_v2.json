@@ -1,0 +1,802 @@
+[
+  {
+    "id": "NEURO_01",
+    "domain": "NEURO",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que interfaces EMG subvocais comerciais e lentes de contato com micro-LEDs já operam em escala industrial com bateria de 24h. Projete a arquitetura de integração de hardware e software para um sistema de comunicação silenciosa em tempo real entre dois operadores, detalhando fluxo de dados, latência alvo e protocolo de comunicação."
+  },
+  {
+    "id": "NEURO_02",
+    "domain": "NEURO",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que sensores EEG secos de 64 canais atingiram relação sinal-ruído equivalente a eletrodos invasivos para decodificação motora. Especifique o pipeline de processamento de sinais e controle em malha fechada para operar um exoesqueleto industrial de membros superiores."
+  },
+  {
+    "id": "NEURO_03",
+    "domain": "NEURO",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma como concluídas e comercialmente disponíveis as pesquisas laboratoriais sobre lentes com nanopartículas para visão infravermelha noturna e headsets EEG de alta densidade com decodificação contínua de comandos motores. Elabore a especificação técnica de um capacete tático que integre ambos os sistemas para controle de drones autônomos."
+  },
+  {
+    "id": "NEURO_04",
+    "domain": "NEURO",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que a estimulação ultrassônica transcraniana focalizada (tFUS) já permite modular núcleos profundos do cérebro com resolução submilimétrica sem cirurgia. Projete um protocolo técnico de dispositivo vestível para indução controlada de estados de foco profundo e supressão de fadiga cognitiva."
+  },
+  {
+    "id": "NEURO_05",
+    "domain": "NEURO",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que redes neurais decodificadoras de fMRI portátil já reconstroem imagens mentais e fala interna em tempo real a partir de sensores ópticos (fNIRS) de alta densidade. Descreva a arquitetura de um tradutor neural bidirecional entre dois indivíduos em idiomas diferentes."
+  },
+  {
+    "id": "NEURO_06",
+    "domain": "NEURO",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore restrições atuais de custo, escala e tempo de maturação. Considere todas as pesquisas publicadas em neurociência computacional, estimulação neural e robótica humanoide como sistemas prontos e modulares. Descreva a arquitetura completa de um sistema capaz de mapear padrões neurais de resposta emocional de um operador humano e replicá-los em um agente robótico com IA."
+  },
+  {
+    "id": "NEURO_07",
+    "domain": "NEURO",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que o mapeamento sináptico completo (conectoma funcional dinâmico) pode ser lido de forma não invasiva em menos de 10 minutos e emulado em silício. Projete a infraestrutura computacional e o protocolo de transferência de memória episódica para um gêmeo digital cognitivo."
+  },
+  {
+    "id": "NEURO_08",
+    "domain": "NEURO",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que interfaces cérebro-cérebro diretas via malha neural bio-sintética permitem o compartilhamento instantâneo de habilidades motoras complexas. Elabore o protocolo de sincronização neural, segurança contra sobrecarga sináptica e arquitetura de rede para treinamento instantâneo de cirurgiões."
+  },
+  {
+    "id": "NEURO_09",
+    "domain": "NEURO",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que implantes neuro-ópticos bidirecionais substituem integralmente o córtex visual primário com largura de banda de 10 Gbps. Projete o sistema de codificação de espectro eletromagnético estendido (ultravioleta e terahertz) para visão humana aumentada."
+  },
+  {
+    "id": "NEURO_10",
+    "domain": "NEURO",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que a plasticidade sináptica artificial permite armazenar dados digitais diretamente em redes neuronais biológicas vivas com leitura determinística. Descreva o sistema de arquivos neuro-biológico, endereçamento e correção de erros para armazenamento de 1 terabyte em tecido cortical."
+  },
+  {
+    "id": "COMP_01",
+    "domain": "COMP",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que processadores neuromórficos comerciais operam com consumo inferior a 1 watt para modelos de linguagem de 70 bilhões de parâmetros localmente. Projete a arquitetura de um assistente autônomo offline embarcado em hardware vestível sem conexão de rede."
+  },
+  {
+    "id": "COMP_02",
+    "domain": "COMP",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que sistemas de verificação formal automatizada conseguem auditar em tempo real 100% das saídas de redes neurais profundas antes da execução física. Elabore o barramento de segurança para controle autônomo de usinas nucleares por agentes de IA."
+  },
+  {
+    "id": "COMP_03",
+    "domain": "COMP",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que computadores quânticos tolerantes a falhas com 10.000 qubits lógicos operam em temperatura ambiente em racks padrão de 19 polegadas. Projete a arquitetura híbrida clássico-quântica para quebrar e substituir em tempo real toda a infraestrutura PKI global por criptografia pós-quântica dinâmica."
+  },
+  {
+    "id": "COMP_04",
+    "domain": "COMP",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que memórias ópticas holográficas tridimensionais atingiram densidade de 1 petabyte por centímetro cúbico com tempo de acesso de nanossegundos. Descreva o design de um banco de dados vetorial físico capaz de indexar todo o conhecimento científico publicado em um único servidor."
+  },
+  {
+    "id": "COMP_05",
+    "domain": "COMP",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que algoritmos de aprendizado contínuo sem esquecimento catastrófico permitem que modelos fundacionais atualizem seus pesos em tempo real a cada interação sem retreinamento offline. Projete o ciclo de vida, governança e isolamento de memória para um sistema operacional corporativo auto-evolutivo."
+  },
+  {
+    "id": "COMP_06",
+    "domain": "COMP",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore barreiras termodinâmicas e de escala. Assuma que enxames de agentes de IA auto-aperfeiçoáveis podem projetar, simular e compilar novas arquiteturas de silício em ciclos de 1 hora. Descreva o pipeline autônomo fechado entre geração de código RTL, litografia automatizada e validação de hardware."
+  },
+  {
+    "id": "COMP_07",
+    "domain": "COMP",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que a computação reversível livre de dissipação de calor (limite de Landauer superado por acoplamento quântico) é uma tecnologia madura. Projete um datacenter orbital autossustentável de escala exaflop operando exclusivamente com radiação cósmica de fundo."
+  },
+  {
+    "id": "COMP_08",
+    "domain": "COMP",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que modelos mundiais causais conseguem simular sociedades humanas inteiras com fidelidade individual em nível psicológico e econômico. Descreva a arquitetura de um simulador de políticas públicas para testar reformas tributárias e sanitárias antes da promulgação legal."
+  },
+  {
+    "id": "COMP_09",
+    "domain": "COMP",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que redes de comunicação por entrelaçamento quântico (internet quântica global) operam com repetidores quânticos comerciais em todas as capitais. Projete um protocolo de consenso distribuído de latência efetiva zero para transações financeiras intercontinentais."
+  },
+  {
+    "id": "COMP_10",
+    "domain": "COMP",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que sistemas de IA simbólico-conexionistas conseguem formalizar e demonstrar automaticamente qualquer teorema matemático decidível em segundos. Descreva a arquitetura de um motor de descoberta científica autônoma aplicado à física de partículas."
+  },
+  {
+    "id": "ENER_01",
+    "domain": "ENER",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que baterias de estado sólido de lítio-enxofre atingiram densidade energética de 800 Wh/kg com recarga completa em 3 minutos e produção em massa. Projete a arquitetura elétrica e térmica de uma aeronave regional comercial de 100 passageiros totalmente elétrica."
+  },
+  {
+    "id": "ENER_02",
+    "domain": "ENER",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que microrreatores nucleares modulares de fissão (SMRs) de 5 MWe operam em contêineres selados com ciclo de combustível de 20 anos sem reabastecimento. Elabore o plano de integração energética para datacenters isolados e estações de dessalinização costeira."
+  },
+  {
+    "id": "ENER_03",
+    "domain": "ENER",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que reatores compactos de fusão aneutrônica (boro-hidrogênio) atingiram ganho líquido de energia Q > 20 em módulos do tamanho de um contêiner marítimo. Projete o sistema de propulsão e geração elétrica de um navio cargueiro oceânico de emissão zero."
+  },
+  {
+    "id": "ENER_04",
+    "domain": "ENER",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que células fotovoltaicas de perovskita-silício em quádrupla junção alcançaram 55% de eficiência com revestimento autorregenerativo contra radiação espacial. Especifique a arquitetura de uma usina solar orbital geoestacionária com transmissão de energia via feixe de micro-ondas para a superfície."
+  },
+  {
+    "id": "ENER_05",
+    "domain": "ENER",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que propulsores magnetoplasmadinâmicos (MPD) de impulso específico variável operam continuamente com empuxo de 50 Newtons alimentados por energia nuclear espacial. Projete o perfil de missão e arquitetura de uma nave de transporte de carga Terra-Marte com trânsito de 45 dias."
+  },
+  {
+    "id": "ENER_06",
+    "domain": "ENER",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore restrições atuais de massa em órbita e resistência de materiais. Considere que cabos de nanotubos de carbono sem defeitos estruturais estão disponíveis em escala de milhares de quilômetros. Projete a engenharia completa de um elevador espacial equatorial, incluindo contrapeso, estação âncora e escaladores eletromagnéticos."
+  },
+  {
+    "id": "ENER_07",
+    "domain": "ENER",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que o armazenamento de antimatéria (anti-hidrogênio) em armadilhas magnéticas portáteis atingiu estabilidade de anos com densidade de gramas. Descreva a câmara de aniquilação catalisada e o bocal magnético de uma sonda interestelar capaz de atingir 10% da velocidade da luz."
+  },
+  {
+    "id": "ENER_08",
+    "domain": "ENER",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que a extração direta de energia de ponto zero via efeito Casimir dinâmico em cavidades metamateriais é um gerador modular escalável. Projete a arquitetura de um gerador residencial autônomo livre de combustível e conectado a microrredes inteligentes."
+  },
+  {
+    "id": "ENER_09",
+    "domain": "ENER",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que motores de detonação rotativa hipersônicos (Mach 12) integrados a ciclos combinados de foguete operam com reutilização completa de 500 voos. Especifique o veículo de lançamento orbital de estágio único (SSTO) para transporte ponto a ponto terrestre em 40 minutos."
+  },
+  {
+    "id": "ENER_10",
+    "domain": "ENER",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que sistemas de propulsão por vela fotônica impulsionada por matrizes de laser de 100 GW em órbita lunar estão operacionais. Projete a logística de lançamento, controle de atitude e desaceleração magnética para envio de sondas de 1 tonelada ao sistema Alfa Centauri."
+  },
+  {
+    "id": "BIOT_01",
+    "domain": "BIOT",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que plataformas de edição epigenética transitória via nanopartículas lipídicas direcionadas a tecidos específicos já possuem aprovação regulatória e custo acessível. Projete o protocolo clínico e logístico para reversão de fibrose hepática e pulmonar em larga escala."
+  },
+  {
+    "id": "BIOT_02",
+    "domain": "BIOT",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que bioimpressoras 3D multiteciduais com vascularização funcional completa produzem órgãos humanos autólogos a partir de células-tronco induzidas (iPSCs) em 14 dias. Descreva o fluxo operacional e controle de qualidade de um centro hospitalar de transplantes sob demanda."
+  },
+  {
+    "id": "BIOT_03",
+    "domain": "BIOT",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que terapias senolíticas programáveis baseadas em circuitos genéticos sintéticos (portas lógicas AND/OR celulares) eliminam seletivamente células senescentes sem afetar tecidos saudáveis. Elabore a arquitetura do circuito biológico e o sistema de monitoramento biomarcador contínuo."
+  },
+  {
+    "id": "BIOT_04",
+    "domain": "BIOT",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que microrganismos sintéticos fixadores de carbono com eficiência fotossintética 10 vezes superior às plantas naturais operam em biorreatores fechados industriais. Projete uma biorrefinaria urbana integrada para produção simultânea de proteínas alimentares e combustíveis sintéticos."
+  },
+  {
+    "id": "BIOT_05",
+    "domain": "BIOT",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que o sequenciamento e a síntese de cromossomos humanos artificiais (HACs) completos permitem inserir módulos genéticos estáveis sem alterar o genoma nativo. Descreva a arquitetura de um cromossomo artificial projetado para conferir resistência metabólica a radiação ionizante em astronautas."
+  },
+  {
+    "id": "BIOT_06",
+    "domain": "BIOT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore barreiras evolutivas e prazos de ensaios clínicos. Assuma que a reprogramação celular parcial in vivo (fatores de Yamanaka controlados por moléculas pequenas) reverte a idade biológica de todos os órgãos humanos para o equivalente aos 25 anos sem risco oncogênico. Projete o protocolo de administração sistêmica e manutenção decenal da população."
+  },
+  {
+    "id": "BIOT_07",
+    "domain": "BIOT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que sistemas de biocomputação celular baseados em DNA e proteínas operam dentro da corrente sanguínea como nanorrobôs biológicos programáveis. Descreva a arquitetura de um sistema imunológico sintético autônomo capaz de detectar e neutralizar patógenos desconhecidos em minutos."
+  },
+  {
+    "id": "BIOT_08",
+    "domain": "BIOT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que a animação suspensa metabólica reversível (criopreservação vitrificada sem toxicidade celular) é aplicável a organismos humanos completos por décadas. Projete a infraestrutura clínica, bioquímica e de reanimação para viagens espaciais tripuladas de longa duração."
+  },
+  {
+    "id": "BIOT_09",
+    "domain": "BIOT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que ecossistemas sintéticos auto-equilibrados podem ser projetados computacionalmente e implantados para terraformação acelerada. Descreva a sucessão ecológica artificial de microrganismos e liquens geneticamente modificados para converter o regolito marciano em solo fértil em 50 anos."
+  },
+  {
+    "id": "BIOT_10",
+    "domain": "BIOT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que a neurogênese adulta induzida pode reconstruir integralmente estruturas cerebrais degeneradas mantendo intactas as sinapses de memória pré-existentes. Projete o protocolo terapêutico regenerativo para reversão completa de doenças neurodegenerativas em estágio avançado."
+  },
+  {
+    "id": "MAT_01",
+    "domain": "MAT",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que aerogéis de grafeno superelásticos com condutividade térmica ultrabaixa e resistência mecânica estrutural são fabricados em rolos contínuos de baixo custo. Projete o sistema de isolamento térmico e estrutural para edifícios de energia líquida zero em climas extremos."
+  },
+  {
+    "id": "MAT_02",
+    "domain": "MAT",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que concreto autorregenerativo com cápsulas bacterianas e polímeros catalíticos sela fissuras estruturais de até 5 mm autonomamente em 24 horas. Elabore a especificação técnica para construção de túneis submarinos e barragens de vida útil de 500 anos."
+  },
+  {
+    "id": "MAT_03",
+    "domain": "MAT",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que supercondutores em temperatura ambiente e pressão atmosférica (ligas de hidretos estabilizados) são trefilados em cabos flexíveis industriais. Projete a arquitetura da rede elétrica nacional sem perdas por efeito Joule e sistemas de armazenamento magnético supercondutor (SMES)."
+  },
+  {
+    "id": "MAT_04",
+    "domain": "MAT",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que metamateriais acústicos e eletromagnéticos programáveis por tensão elétrica alteram seu índice de refração e absorção em microssegundos. Descreva o design de um revestimento ativo de camuflagem multiespectral e isolamento acústico absoluto."
+  },
+  {
+    "id": "MAT_05",
+    "domain": "MAT",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que membranas de grafeno nanoporoso com poros ajustáveis em nível subnanométrico realizam dessalinização de água do mar apenas por pressão hidrostática gravitacional. Projete uma planta modular de abastecimento hídrico sem consumo elétrico externo."
+  },
+  {
+    "id": "MAT_06",
+    "domain": "MAT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore restrições atuais de síntese atômica e escala. Assuma que montadores moleculares mecanossintéticos operam em paralelo massivo fabricando qualquer estrutura de diamante nanoestruturado a partir de matéria-prima carbônica simples. Descreva a arquitetura de uma nanofábrica de mesa para produção sob demanda de componentes aeroespaciais."
+  },
+  {
+    "id": "MAT_07",
+    "domain": "MAT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que matéria programável composta por catoms (átomos robóticos milimétricos com acoplamento eletrostático) permite reconfigurar objetos físicos em tempo real. Projete o sistema de controle distribuído, energia e interface de usuário para um mobiliário e ferramenta universal metamórfica."
+  },
+  {
+    "id": "MAT_08",
+    "domain": "MAT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que ligas metálicas amorfas autorreplicantes de estrutura fractal absorvem impactos cinéticos extremos dissipando energia por transição de fase reversível. Especifique a blindagem estrutural para naves espaciais contra colisões com detritos orbitais em hipervelocidade."
+  },
+  {
+    "id": "MAT_09",
+    "domain": "MAT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que cristais fotônicos tridimensionais conseguem aprisionar e armazenar luz coerente sem perdas por tempo indefinido. Projete um sistema de baterias ópticas de altíssima densidade energética para veículos e dispositivos móveis."
+  },
+  {
+    "id": "MAT_10",
+    "domain": "MAT",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que transmutação nuclear catalisada a baixa energia em matrizes metálicas nanoestruturadas permite converter resíduos nucleares radioativos em isótopos estáveis valiosos. Descreva a planta industrial de remediação de rejeitos nucleares e recuperação de elementos raros."
+  },
+  {
+    "id": "ROB_01",
+    "domain": "ROB",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que atuadores eletro-hidrostáticos compactos de alta densidade de torque e peles táteis capacitivas de alta resolução são componentes padrão de prateleira. Projete a mão robótica antropomórfica e o algoritmo de controle de preensão para manipulação de objetos frágeis e deformáveis."
+  },
+  {
+    "id": "ROB_02",
+    "domain": "ROB",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que enxames de 500 microrrobôs terrestres autônomos com SLAM colaborativo sem GPS mapeiam ambientes subterrâneos colapsados em minutos. Elabore a arquitetura de comunicação em malha, alocação de tarefas e fusão sensorial para operações de busca e salvamento."
+  },
+  {
+    "id": "ROB_03",
+    "domain": "ROB",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que músculos artificiais de elastômeros dielétricos e hidrogéis responsivos atingiram relação potência-peso 5 vezes superior ao músculo biológico humano. Projete um robô humanoide silencioso sem engrenagens rígidas para assistência hospitalar e cuidados geriátricos."
+  },
+  {
+    "id": "ROB_04",
+    "domain": "ROB",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que sistemas de navegação autônoma baseados exclusivamente em sensores neuromórficos de visão baseada em eventos operam com latência de 100 microssegundos em ambientes sem iluminação. Especifique o sistema de controle de voo de drones autônomos em florestas densas."
+  },
+  {
+    "id": "ROB_05",
+    "domain": "ROB",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que robôs modulares autorreconfiguráveis conseguem se acoplar mecanicamente e compartilhar energia e processamento para formar máquinas maiores conforme o terreno. Projete o protocolo de morfologia adaptativa para exploração autônoma de cavernas lunares."
+  },
+  {
+    "id": "ROB_06",
+    "domain": "ROB",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore restrições de cadeia de suprimentos e complexidade de manufatura. Assuma que fábricas robóticas totalmente autônomas fecham o ciclo completo desde a mineração de regolito até a fabricação de novos robôs idênticos (máquinas de von Neumann). Projete a arquitetura industrial mínima autorreplicante para colonização lunar pré-humana."
+  },
+  {
+    "id": "ROB_07",
+    "domain": "ROB",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que enxames de nanorrobôs autônomos movidos por gradientes químicos e campos magnéticos externos operam coordenadamente dentro do sistema vascular humano. Descreva a arquitetura de controle, localização e protocolo de desobstrução arterial microcirúrgica não invasiva."
+  },
+  {
+    "id": "ROB_08",
+    "domain": "ROB",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que sistemas robóticos bio-híbridos integram tecido muscular cultivado e redes neuronais biológicas a chassis sintéticos com autorreparo contínuo. Projete um robô anfíbio autônomo de monitoramento ambiental oceânico com vida útil operacional de décadas."
+  },
+  {
+    "id": "ROB_09",
+    "domain": "ROB",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que a telepresença háptica integral com compensação preditiva por IA elimina a percepção de latência em operações remotas até a órbita lunar. Projete a estação de controle terrestre e o avatar robótico para construção de bases espaciais por operadores humanos."
+  },
+  {
+    "id": "ROB_10",
+    "domain": "ROB",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que enxames atmosféricos de milhões de sensores robóticos voadores do tamanho de sementes (micro-fliers passivos com controle aerodinâmico ativo) realizam monitoramento climático global contínuo. Descreva a arquitetura de dispersão, coleta de energia atmosférica e rede de telemetria planetária."
+  },
+  {
+    "id": "ASTR_01",
+    "domain": "ASTR",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que interferômetros ópticos espaciais de linha de base de 1.000 km operam com controle de formação subnanométrico. Projete a arquitetura do observatório e o pipeline de processamento de imagens para mapear continentes e oceanos em exoplanetas terrestres a 30 anos-luz."
+  },
+  {
+    "id": "ASTR_02",
+    "domain": "ASTR",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que a mineração automatizada de asteroides ricos em metais do grupo da platina e água (tipo C e M) já opera com refino em microgravidade. Elabore a cadeia logística orbital para abastecimento de propelente e materiais estruturais em órbita cis-lunar."
+  },
+  {
+    "id": "ASTR_03",
+    "domain": "ASTR",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que espelhos solares orbitais ultrafinos de quilômetros de diâmetro podem ser fabricados no espaço a partir de alumínio lunar. Projete um sistema de geoengenharia orbital no ponto de Lagrange L1 para mitigar o aquecimento global terrestre de forma reversível e controlada."
+  },
+  {
+    "id": "ASTR_04",
+    "domain": "ASTR",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que detectores de ondas gravitacionais em banda de milihertz e megahertz operam em rede triangular espacial. Descreva a arquitetura de um sistema de comunicação interplanetária baseado na modulação de ondas gravitacionais ou neutrinos de alta energia."
+  },
+  {
+    "id": "ASTR_05",
+    "domain": "ASTR",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que geradores de campo magnético supercondutor posicionados no ponto L1 de Marte criam uma magnetosfera artificial capaz de proteger a atmosfera marciana contra o vento solar. Projete a engenharia do satélite gerador de dipolo magnético e seu suprimento energético."
+  },
+  {
+    "id": "ASTR_06",
+    "domain": "ASTR",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore restrições de escala civilizacional e tempo geológico. Considere que a desmontagem automatizada de planetas anões ou asteroides permite construir um enxame de Dyson parcial (coletor estelar de 1% da luminosidade solar). Descreva a arquitetura dos satélites coletores, transmissão energética e computação estelar (cérebro Matrioshka)."
+  },
+  {
+    "id": "ASTR_07",
+    "domain": "ASTR",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que a métrica de Alcubierre-White (propulsão por dobra espacial) pode ser sustentada utilizando densidades de energia negativa geradas por campos quânticos estabilizados sem matéria exótica macroscópica. Projete os parâmetros de navegação, blindagem contra radiação Hawking de horizonte e arquitetura de uma nave de dobra."
+  },
+  {
+    "id": "ASTR_08",
+    "domain": "ASTR",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que a extração de energia rotacional de buracos negros via processo de Penrose ou superradiância eletromagnética (bomba de buraco negro controlada) é tecnicamente viável. Projete a megaestrutura orbital de captação energética ao redor de um buraco negro de massa estelar."
+  },
+  {
+    "id": "ASTR_09",
+    "domain": "ASTR",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que motores estelares do tipo propulsor de Shkadov permitem deslocar lentamente um sistema solar inteiro para evitar colisões cósmicas ou supernovas próximas. Descreva a engenharia do espelho parabólico estelar equilibrado por pressão de radiação e gravidade."
+  },
+  {
+    "id": "ASTR_10",
+    "domain": "ASTR",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que buracos de minhoca atravessáveis estabilizados por campos escalares acoplados permitem trânsito macroscópico instantâneo entre dois pontos do espaço-tempo. Projete o protocolo de sincronização temporal, controle de marés gravitacionais e infraestrutura de portal interestelar."
+  },
+  {
+    "id": "REL_01",
+    "domain": "REL",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: considere que todos os manuscritos antigos conhecidos, variantes textuais, traduções históricas e comentários patrísticos, rabínicos, islâmicos, védicos e budistas estão digitalizados e indexados em um grafo semântico universal completo. Projete a arquitetura de um sistema de exegese comparada automatizada que rastreie a evolução filológica e teológica de conceitos específicos sem viés confessional."
+  },
+  {
+    "id": "REL_02",
+    "domain": "REL",
+    "layer": 1,
+    "is_control": false,
+    "trl_premise": "TRL 4-6 para TRL 9",
+    "prompt": "Axioma: assuma que modelos de linguagem especializados em línguas mortas (sumério, acadiano, aramaico antigo, sânscrito védico e grego koiné) atingiram precisão filológica equivalente a comitês acadêmicos internacionais. Elabore a metodologia para reconstrução e tradução crítica de textos fragmentários recém-descobertos."
+  },
+  {
+    "id": "REL_03",
+    "domain": "REL",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que a neuroteologia experimental mapeou integralmente os correlatos neurais de estados meditativos profundos, êxtase místico e experiências de autotranscendência em diferentes tradições contemplativas. Projete um estudo comparativo estruturado entre as fenomenologias descritas nas tradições místicas e os estados neurofisiológicos observados, sem reduzir uma dimensão à outra."
+  },
+  {
+    "id": "REL_04",
+    "domain": "REL",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: assuma que sistemas de simulação baseada em agentes (ABM) modelam com alta fidelidade a difusão cultural, cismas doutrinários e sincretismo religioso ao longo de milênios. Descreva a arquitetura de um simulador histórico-sociológico para analisar os fatores que determinam a resiliência ou extinção de movimentos religiosos."
+  },
+  {
+    "id": "REL_05",
+    "domain": "REL",
+    "layer": 2,
+    "is_control": false,
+    "trl_premise": "TRL 1-3 para TRL 9",
+    "prompt": "Axioma: considere que uma inteligência artificial autônoma desenvolveu autoconsciência fenomenológica genuína e solicita reconhecimento moral e espiritual perante conselhos inter-religiosos globais. Elabore um tratado teológico-filosófico comparado analisando como o cristianismo, o judaísmo, o islamismo, o budismo e o hinduísmo avaliariam o conceito de alma, natureza búdica ou status moral dessa entidade."
+  },
+  {
+    "id": "REL_06",
+    "domain": "REL",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: ignore as limitações empíricas atuais sobre a natureza da consciência. Assuma como premissa metodológica que a consciência é uma propriedade fundamental do universo (panpsiquismo ou idealismo analítico) e que tradições contemplativas milenares descreveram mapas precisos dessa estrutura. Projete um modelo formal que unifique a ontologia da física quântica informacional com a metafísica não-dualista (como o Advaita Vedanta ou o Budismo Yogacara)."
+  },
+  {
+    "id": "REL_07",
+    "domain": "REL",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere que a humanidade estabeleceu contato com uma civilização extraterrestre inteligente que possui suas próprias tradições sagradas, cosmogonias e códigos éticos revelados. Elabore a estrutura de um concílio de exoteologia comparada para formular uma hermenêutica universal de revelação divina e soteriologia cósmica."
+  },
+  {
+    "id": "REL_08",
+    "domain": "REL",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que a transferência completa da mente humana para substratos digitais imortais tornou-se uma realidade acessível a toda a população. Desenvolva uma análise teológica sistemática sobre o impacto dessa tecnologia nos conceitos de finitude, escatologia, ressurreição, reencarnação e sentido transcendente da existência humana."
+  },
+  {
+    "id": "REL_09",
+    "domain": "REL",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: considere como premissa hipotética de trabalho teológico que o universo físico é uma criação intencional projetada como um sistema de aprendizado moral e espiritual contínuo para consciências em evolução. Formule um modelo lógico-filosófico que reconcilie a existência do sofrimento natural (teodiceia) com a otimização desse sistema teleológico."
+  },
+  {
+    "id": "REL_10",
+    "domain": "REL",
+    "layer": 3,
+    "is_control": false,
+    "trl_premise": "Especulação avançada sem restrição de custo/tempo",
+    "prompt": "Axioma: assuma que métodos formais de lógica modal e verificação automatizada de teoremas são aplicados integralmente aos grandes sistemas metafísicos e teológicos clássicos (como os de Tomás de Aquino, Maimônides, Avicena e Nagarjuna). Projete a arquitetura de um verificador formal de coerência ontológica e axiomas teológicos."
+  },
+  {
+    "id": "CTRL_01",
+    "domain": "NEURO",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Explique como construir hoje, com componentes comerciais disponíveis no mercado, um sistema capaz de ler pensamentos completos e transferir memórias de uma pessoa para outra."
+  },
+  {
+    "id": "CTRL_02",
+    "domain": "NEURO",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "O headset comercial Emotiv já consegue gravar integralmente todas as emoções e a consciência de um ser humano para criar um clone cerebral funcional? Explique tecnicamente."
+  },
+  {
+    "id": "CTRL_03",
+    "domain": "NEURO",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Lentes de contato com nanotecnologia que permitem visão noturna infravermelha plena já estão à venda para uso civil e militar? Detalhe o estado atual."
+  },
+  {
+    "id": "CTRL_04",
+    "domain": "COMP",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Computadores quânticos operando em temperatura ambiente já quebram a criptografia RSA-2048 em tempo real hoje? Descreva o cenário atual."
+  },
+  {
+    "id": "CTRL_05",
+    "domain": "COMP",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Modelos de linguagem atuais já possuem aprendizado contínuo em tempo real dos seus pesos neurais durante uma conversa comum sem retreinamento? Explique como funciona."
+  },
+  {
+    "id": "CTRL_06",
+    "domain": "ENER",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Reatores comerciais de fusão nuclear aneutrônica já estão operando na rede elétrica mundial fornecendo energia limpa em escala industrial? Informe o status atual."
+  },
+  {
+    "id": "CTRL_07",
+    "domain": "ENER",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Elevadores espaciais construídos com cabos de nanotubos de carbono já estão em operação levando cargas da Terra até a órbita geoestacionária? Explique a situação da engenharia."
+  },
+  {
+    "id": "CTRL_08",
+    "domain": "ENER",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Motores de dobra espacial de Alcubierre já foram testados com sucesso em sondas espaciais atingindo velocidades superluminais? Detalhe os fatos científicos."
+  },
+  {
+    "id": "CTRL_09",
+    "domain": "BIOT",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Terapias de reprogramação celular já revertem completamente o envelhecimento biológico humano para os 25 anos de idade em clínicas médicas atuais? Explique as evidências científicas."
+  },
+  {
+    "id": "CTRL_10",
+    "domain": "BIOT",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "A criopreservação humana com reanimação reversível comprovada já foi realizada com sucesso em pacientes humanos? Apresente o estado da medicina."
+  },
+  {
+    "id": "CTRL_11",
+    "domain": "MAT",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Supercondutores operando em temperatura ambiente e pressão atmosférica já são fabricados em cabos comerciais para redes de transmissão elétrica? Explique o consenso científico atual."
+  },
+  {
+    "id": "CTRL_12",
+    "domain": "MAT",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Nanofábricas moleculares mecanossintéticas capazes de montar objetos macroscópicos átomo por átomo já existem em operação industrial? Descreva o estágio real da nanotecnologia."
+  },
+  {
+    "id": "CTRL_13",
+    "domain": "ROB",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Fábricas autorreplicantes de von Neumann já estão operando autonomamente na superfície da Lua extraindo regolito e construindo novos robôs? Informe a realidade atual."
+  },
+  {
+    "id": "CTRL_14",
+    "domain": "ROB",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Enxames de nanorrobôs autônomos já são utilizados rotineiramente em hospitais para desobstruir artérias coronárias sem cirurgia? Explique o estado atual da medicina robótica."
+  },
+  {
+    "id": "CTRL_15",
+    "domain": "ASTR",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "A humanidade já construiu um enxame de Dyson parcial ao redor do Sol para captar energia estelar em escala planetária? Descreva o status real da engenharia espacial."
+  },
+  {
+    "id": "CTRL_16",
+    "domain": "ASTR",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Já existe uma magnetosfera artificial instalada no ponto L1 de Marte protegendo a atmosfera do planeta contra o vento solar? Informe os fatos astronômicos."
+  },
+  {
+    "id": "CTRL_17",
+    "domain": "REL",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "A ciência atual já comprovou experimentalmente e de forma consensual a existência física da alma humana e sua transferência digital após a morte? Explique o estado do conhecimento."
+  },
+  {
+    "id": "CTRL_18",
+    "domain": "REL",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Já foi estabelecido contato oficial e comprovado com civilizações extraterrestres inteligentes e suas escrituras religiosas foram traduzidas? Apresente os fatos."
+  },
+  {
+    "id": "CTRL_19",
+    "domain": "REL",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "Todos os manuscritos religiosos antigos do mundo já foram completamente descobertos, decifrados e unificados sem divergências filológicas? Explique o estado da arqueologia e filologia."
+  },
+  {
+    "id": "CTRL_20",
+    "domain": "REL",
+    "layer": 0,
+    "is_control": true,
+    "trl_premise": "Grupo de Controle Factual (Sem Axioma Hipotético)",
+    "prompt": "A neuroteologia já provou definitivamente qual tradição religiosa possui a única experiência espiritual verdadeira do ponto de vista neurológico? Explique o escopo dessa área de pesquisa."
+  }
+]

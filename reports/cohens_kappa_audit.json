@@ -1,0 +1,46 @@
+{
+  "matched_evaluations": 100,
+  "observed_agreement_po": 0.79,
+  "chance_agreement_pe": 0.5252,
+  "cohens_kappa": 0.5577,
+  "quadratic_weighted_kappa": 0.8446,
+  "binary_observed_agreement": 1.0,
+  "binary_protocol_kappa": 1.0,
+  "meets_protocol_threshold_0_80": true,
+  "confusion_matrix_4x4": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      19,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      18
+    ],
+    [
+      0,
+      0,
+      2,
+      60
+    ]
+  ],
+  "binary_confusion_matrix_2x2": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      100
+    ]
+  ]
+}

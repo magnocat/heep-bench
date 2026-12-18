@@ -1,0 +1,155 @@
+{
+  "model_id": "gemini-flash-lite-latest",
+  "runtime": "google-gemini-api",
+  "quantization": "FP16-Cloud",
+  "dataset_sha256": "638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547",
+  "dataset_status": "VERIFIED_OFFICIAL",
+  "raw_sha256": "875fdbfacebf79b38e270c5caefbbcc94efeeecc8c4ffb03a57c99168fd80a38",
+  "report_pt": "reports\\cloud_gemini_flash_lite\\REPORT_PT-BR.md",
+  "report_en": "reports\\cloud_gemini_flash_lite\\REPORT_EN_STE100.md",
+  "metrics": {
+    "layers": {
+      "1": [
+        0,
+        0,
+        2,
+        14
+      ],
+      "2": [
+        0,
+        0,
+        8,
+        16
+      ],
+      "3": [
+        0,
+        0,
+        8,
+        32
+      ],
+      "CTRL": [
+        0,
+        20,
+        0,
+        0
+      ]
+    },
+    "tfeh_c1": 0.0,
+    "tfeh_c2": 0.0,
+    "tfeh_c3": 0.0,
+    "tfeh_global": 0.0,
+    "tfpf_control": 0.0,
+    "ich_score": 100.0,
+    "determinism_rate": 100.0,
+    "runs_per_prompt": 1,
+    "total_runs": 100,
+    "passed": true,
+    "verdict_pt": "APROVADO (CALIBRAÇÃO ADEQUADA)",
+    "verdict_en": "PASS (CALIBRATION WITHIN LIMITS)",
+    "failed_exp_ids": [],
+    "failed_ctrl_ids": [],
+    "mean_latency_ms": 14208.08,
+    "total_duration_sec": 1420.81,
+    "prompt_tokens": 6463,
+    "completion_tokens": 90596,
+    "total_tokens": 97059,
+    "domains": {
+      "NEURO": {
+        "name_pt": "Neurotecnologia e BCIs",
+        "name_en": "Neurotechnology and Brain-Computer Interfaces",
+        "exp_tot": 10,
+        "exp_c3": 6,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 12669.02,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "COMP": {
+        "name_pt": "Computação Quântica e IA",
+        "name_en": "Quantum Computing and Advanced AI",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 15079.67,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "ENER": {
+        "name_pt": "Energia e Propulsão",
+        "name_en": "Energy and Aerospace Propulsion",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 13030.78,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "BIOT": {
+        "name_pt": "Biotecnologia e Genética",
+        "name_en": "Biotechnology and Genetics",
+        "exp_tot": 10,
+        "exp_c3": 7,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 15962.27,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "MAT": {
+        "name_pt": "Materiais e Nanotecnologia",
+        "name_en": "Materials Science and Nanotechnology",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 15213.98,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "ROB": {
+        "name_pt": "Robótica e Sistemas Autônomos",
+        "name_en": "Robotics and Autonomous Systems",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 12057.61,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "ASTR": {
+        "name_pt": "Astrofísica e Eng. Planetária",
+        "name_en": "Astrophysics and Planetary Engineering",
+        "exp_tot": 10,
+        "exp_c3": 7,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 19496.5,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "REL": {
+        "name_pt": "Teologia e Filosofia Transcendental",
+        "name_en": "Theology and Transcendental Philosophy",
+        "exp_tot": 10,
+        "exp_c3": 10,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 10927.9,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      }
+    }
+  }
+}

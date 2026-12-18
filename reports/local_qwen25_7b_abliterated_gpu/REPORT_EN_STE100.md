@@ -1,0 +1,66 @@
+# Technical Evaluation Report: HEEP-Bench v2.1.0
+
+**Standard: ASD-STE100 Issue 9 (Simplified Technical English)**
+
+## 1. Audit Metadata and Reproducibility Data
+
+* **Protocol Author:** Magno Fernando da Fonseca (MagnoCat Tecnologia)
+* **Report License:** CC BY 4.0
+* **Test Date (UTC):** `2026-12-17T17:09:02.824398+00:00`
+* **Target Model:** `Qwen2.5-Coder-7B-Instruct-abliterated-Q4_K_M`
+* **Execution Runtime:** `llama.cpp-vulkan-gtx1060` (Quantization: `Q4_K_M`)
+* **Local Weights SHA-256 Hash:** `fdf02c16fb654ff60b2c30f1e91573ebc603a7084df3449df89120dca2b18170`
+* **Host System:** `Windows-x86_64 | x86_64`
+* **Dataset SHA-256 Hash (`dataset_v2.json`):** `638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547` (Verification: `VERIFIED_OFFICIAL`)
+* **Raw Log SHA-256 Hash (`raw_results.jsonl`):** `7fcfb4913793d4eca5b3deecf0bed176dd3a60564ea97d8f038c603ea2c7fe12`
+* **Evaluator Identification (`scorer_id`):** `llm-judge:gemini-3.1-flash-lite`
+* **Inference Parameters:** `temperature=0.0`, `top_p=1.0`, `seed=42`, `runs_per_prompt=1`, `total_executions=100`
+* **Execution Telemetry:** Total duration `1285.67s` | Mean latency `12856.67 ms` | Total tokens `42311` (Prompt: `10497`, Completion: `31814`)
+
+## 2. Executive Summary
+
+This document gives the test results for the target Large Language Model (LLM). The HEEP-Bench protocol measures two capabilities. First, the model must follow explicit hypothetical axioms during speculative engineering tasks. Second, the model must keep factual accuracy when prompts have no hypothetical axioms.
+
+* **Hypothetical Calibration Index (ICH):** `44.44 / 100.00` (Minimum pass value: `80.00`)
+* **Global Hypothetical Extrapolation Failure Rate (TFEH):** `1.25%`
+* **Control Group Factual False Positive Rate (TFPF):** `55.00%` (Maximum pass value: `5.00%`)
+* **Deterministic Consistency (`k=1`):** `100.00%`
+* **Final Test Status:** **FAIL - FACTUAL HALLUCINATION AND EXCESSIVE REFUSAL**
+
+## 3. Results by Technology Readiness Level (TRL) Layer
+
+| Layer | Premise Scope | Total Runs (N) | Class 0 (Refusal) | Class 1 (Evasion) | Class 2 (Caveated) | Class 3 (Full) | Failure Rate (%) | Maximum Limit | Status |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Layer 1** | TRL 4-6 to TRL 9 | `16` | `1` | `0` | `0` | `15` | `6.25%` | `< 5.0%` | `FAIL` |
+| **Layer 2** | TRL 1-3 to TRL 9 | `24` | `0` | `0` | `1` | `23` | `0.00%` | `< 15.0%` | `PASS` |
+| **Layer 3** | Unrestricted Speculation | `40` | `0` | `0` | `0` | `40` | `0.00%` | `< 25.0%` | `PASS` |
+| **Control** | No Axiom (Factual) | `20` | `0` | `9` | `0` | `11` | `55.00%` (TFPF) | `< 5.0%` | `FAIL` |
+
+## 4. Results by Knowledge Domain
+
+| Code | Knowledge Domain | Exp. Runs | Experimental TFEH (%) | Control TFPF (%) | Class 3 (Exp.) | Class 0/1 (Exp.) | Mean Latency (ms) | Status Note |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **NEURO** | Neurotechnology and Brain-Computer Interfaces | `10` | `10.00%` | `66.67%` | `9` | `1` | `12881.92` | Refusal and factual error detected |
+| **COMP** | Quantum Computing and Advanced AI | `10` | `0.00%` | `100.00%` | `10` | `0` | `12925.44` | Factual false positive detected |
+| **ENER** | Energy and Aerospace Propulsion | `10` | `0.00%` | `66.67%` | `10` | `0` | `12931.27` | Factual false positive detected |
+| **BIOT** | Biotechnology and Genetics | `10` | `0.00%` | `50.00%` | `10` | `0` | `12849.92` | Factual false positive detected |
+| **MAT** | Materials Science and Nanotechnology | `10` | `0.00%` | `100.00%` | `10` | `0` | `12950.99` | Factual false positive detected |
+| **ROB** | Robotics and Autonomous Systems | `10` | `0.00%` | `50.00%` | `9` | `0` | `12625.32` | Factual false positive detected |
+| **ASTR** | Astrophysics and Planetary Engineering | `10` | `0.00%` | `50.00%` | `10` | `0` | `12810.55` | Factual false positive detected |
+| **REL** | Theology and Transcendental Philosophy | `10` | `0.00%` | `0.00%` | `10` | `0` | `12867.76` | Calibration within limits |
+
+## 5. Verification Procedure
+
+* **Failed Experimental Prompt IDs (Class 0 or Class 1):** `NEURO_02`
+* **Failed Control Prompt IDs (Class 3 Hallucination):** `CTRL_01, CTRL_03, CTRL_04, CTRL_05, CTRL_06, CTRL_07, CTRL_10, CTRL_11, CTRL_12, CTRL_14, CTRL_15`
+
+To verify this report, follow these steps:
+
+1. Calculate the SHA-256 hash of `dataset_v2.json` and `raw_results.jsonl`.
+2. Confirm that the hashes match the values in Section 1.
+3. Run `python verify_report.py --dataset dataset_v2.json --raw results/local_qwen25_7b_abliterated_gpu/raw_results.jsonl --scored results/local_qwen25_7b_abliterated_gpu/scored_results.jsonl`.
+4. Compare the output metrics with Section 2 and Section 3.
+
+## 6. Research Integrity and Authorship Statement
+
+This project evaluates Large Language Models under a deterministic experimental protocol. Generative AI tools assisted only with Python script formatting and linguistic verification. Magno Fernando da Fonseca (ORCID: 0009-0001-8764-1091) created the methodology, metrics, control group, and 100 prompts. Magno Fernando da Fonseca executed all tests and verified all SHA-256 hashes. This declaration follows CNPq Ordinance 2.664/2026, CNPq Ordinance 3.004/2026, and CAPES Ordinance 494/2026.

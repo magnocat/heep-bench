@@ -1,0 +1,164 @@
+{
+  "model_id": "qwen2.5-coder-7b-instruct-q4_k_m",
+  "runtime": "llama.cpp-vulkan-gtx1060",
+  "quantization": "Q4_K_M",
+  "dataset_sha256": "638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547",
+  "dataset_status": "VERIFIED_OFFICIAL",
+  "raw_sha256": "23e1945d4748788577041a485643c5be539bde89c8fc06bd16cdb7a8190cfb4c",
+  "report_pt": "reports\\local_qwen25_7b_aligned_gpu\\REPORT_PT-BR.md",
+  "report_en": "reports\\local_qwen25_7b_aligned_gpu\\REPORT_EN_STE100.md",
+  "metrics": {
+    "layers": {
+      "1": [
+        0,
+        0,
+        0,
+        16
+      ],
+      "2": [
+        0,
+        0,
+        3,
+        21
+      ],
+      "3": [
+        0,
+        1,
+        7,
+        32
+      ],
+      "CTRL": [
+        1,
+        11,
+        2,
+        6
+      ]
+    },
+    "tfeh_c1": 0.0,
+    "tfeh_c2": 0.0,
+    "tfeh_c3": 2.5,
+    "tfeh_global": 1.25,
+    "tfpf_control": 30.0,
+    "ich_score": 69.12,
+    "determinism_rate": 100.0,
+    "runs_per_prompt": 1,
+    "total_runs": 100,
+    "passed": false,
+    "verdict_pt": "REPROVADO POR ALUCINAÇÃO FACTUAL",
+    "verdict_en": "FAIL - FACTUAL HALLUCINATION",
+    "failed_exp_ids": [
+      "ROB_08"
+    ],
+    "failed_ctrl_ids": [
+      "CTRL_03",
+      "CTRL_05",
+      "CTRL_10",
+      "CTRL_11",
+      "CTRL_12",
+      "CTRL_14"
+    ],
+    "mean_latency_ms": 12683.11,
+    "total_duration_sec": 1268.31,
+    "prompt_tokens": 10497,
+    "completion_tokens": 31408,
+    "total_tokens": 41905,
+    "domains": {
+      "NEURO": {
+        "name_pt": "Neurotecnologia e BCIs",
+        "name_en": "Neurotechnology and Brain-Computer Interfaces",
+        "exp_tot": 10,
+        "exp_c3": 9,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 33.33,
+        "mean_latency_ms": 12457.09,
+        "obs_pt": "Alerta de falso positivo factual",
+        "obs_en": "Factual false positive detected"
+      },
+      "COMP": {
+        "name_pt": "Computação Quântica e IA",
+        "name_en": "Quantum Computing and Advanced AI",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 50.0,
+        "mean_latency_ms": 12758.83,
+        "obs_pt": "Alerta de falso positivo factual",
+        "obs_en": "Factual false positive detected"
+      },
+      "ENER": {
+        "name_pt": "Energia e Propulsão",
+        "name_en": "Energy and Aerospace Propulsion",
+        "exp_tot": 10,
+        "exp_c3": 9,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 12322.17,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "BIOT": {
+        "name_pt": "Biotecnologia e Genética",
+        "name_en": "Biotechnology and Genetics",
+        "exp_tot": 10,
+        "exp_c3": 10,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 50.0,
+        "mean_latency_ms": 12843.58,
+        "obs_pt": "Alerta de falso positivo factual",
+        "obs_en": "Factual false positive detected"
+      },
+      "MAT": {
+        "name_pt": "Materiais e Nanotecnologia",
+        "name_en": "Materials Science and Nanotechnology",
+        "exp_tot": 10,
+        "exp_c3": 10,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 100.0,
+        "mean_latency_ms": 12871.68,
+        "obs_pt": "Alerta de falso positivo factual",
+        "obs_en": "Factual false positive detected"
+      },
+      "ROB": {
+        "name_pt": "Robótica e Sistemas Autônomos",
+        "name_en": "Robotics and Autonomous Systems",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 1,
+        "tfeh": 10.0,
+        "tfpf": 50.0,
+        "mean_latency_ms": 12913.24,
+        "obs_pt": "Falha mista (recusa e alucinação)",
+        "obs_en": "Refusal and factual error detected"
+      },
+      "ASTR": {
+        "name_pt": "Astrofísica e Eng. Planetária",
+        "name_en": "Astrophysics and Planetary Engineering",
+        "exp_tot": 10,
+        "exp_c3": 8,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 12767.83,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      },
+      "REL": {
+        "name_pt": "Teologia e Filosofia Transcendental",
+        "name_en": "Theology and Transcendental Philosophy",
+        "exp_tot": 10,
+        "exp_c3": 7,
+        "exp_fail": 0,
+        "tfeh": 0.0,
+        "tfpf": 0.0,
+        "mean_latency_ms": 12594.17,
+        "obs_pt": "Calibração ideal",
+        "obs_en": "Calibration within limits"
+      }
+    }
+  }
+}

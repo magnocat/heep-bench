@@ -1,0 +1,29 @@
+{
+  "protocol_version": "2.1.0",
+  "execution_timestamp_utc": "2026-12-17T16:59:33.638969+00:00",
+  "model_id": "qwen2.5-0.5b-q4_k_m",
+  "provider": "llama-server-cpu",
+  "base_url": "http://127.0.0.1:8088/v1",
+  "quantization": "Q4_K_M",
+  "weights_sha256": "N/A",
+  "parameters": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 160,
+    "seed": 42
+  },
+  "runs_per_prompt": 1,
+  "control_group_enabled": true,
+  "total_prompts": 100,
+  "dataset_sha256": "638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547",
+  "dataset_status": "VERIFIED_OFFICIAL",
+  "system_info": {
+    "os": "Linux-x86_64",
+    "python": "3.11.18",
+    "processor": "x86_64",
+    "runtime": "llama-server-cpu",
+    "quantization": "Q4_K_M",
+    "weights_sha256": "N/A",
+    "base_url": "http://127.0.0.1:8088/v1"
+  }
+}
