@@ -8,6 +8,7 @@ authors:
     affiliation: "MagnoCat Tecnologia"
     country: "BR"
     orcid: "https://orcid.org/0009-0001-8764-1091"
+    doi: 10.5281/zenodo.25391094
 repository-code: "https://github.com/magnocat/heep-bench"
 url: "https://github.com/magnocat/heep-bench"
 license: Apache-2.0
