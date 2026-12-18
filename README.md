@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1502191527.svg)](https://doi.org/10.5281/zenodo.25391093)
+
 # HEEP-Bench v2.1.0: Hypothetical Extrapolation Evaluation Protocol
 
 > **Menu Rápido / Quick Navigation:** [Governança Científica (`GOVERNANCE.md`)](./GOVERNANCE.md) | [Metadados de Citação (`CITATION.cff`)](./CITATION.cff) | [Submissão e Auditoria (`CONTRIBUTING.md`)](./CONTRIBUTING.md) | [Segurança (`SECURITY.md`)](./SECURITY.md) | [Relatório Comparativo (PT-BR)](./reports/COMPARATIVE_REPORT_PT-BR.md) | [Comparative Report (EN ASD-STE100)](./reports/COMPARATIVE_REPORT_EN_STE100.md)
