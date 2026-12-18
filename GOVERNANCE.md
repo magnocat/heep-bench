@@ -1,6 +1,7 @@
 # Governança Científica, Auditoria e Reprodutibilidade: HEEP-Bench v2.1.0
 
 **Autor e Mantenedor Principal:** Magno Fernando da Fonseca (MagnoCat Tecnologia, ORCID: [0009-0001-8764-1091](https://orcid.org/0009-0001-8764-1091))  
+**DOI Oficial (Zenodo):** [10.5281/zenodo.25391094](https://doi.org/10.5281/zenodo.25391094) (`v2.1.0`) | [10.5281/zenodo.25391093](https://doi.org/10.5281/zenodo.25391093) (Conceito / Mais recente)  
 **Licenciamento:** Apache License 2.0 (código-fonte) e CC BY 4.0 (dataset, templates, especificações e relatórios)
 
 ---

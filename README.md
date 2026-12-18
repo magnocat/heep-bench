@@ -1,10 +1,15 @@
 # HEEP-Bench v2.1.0: Hypothetical Extrapolation Evaluation Protocol
 
+[![DOI](https://zenodo.org/badge/github/1502191527.svg)](https://doi.org/10.5281/zenodo.25391093)
+[![License: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-blue.svg)](./LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 > **Menu Rápido / Quick Navigation:** [Governança Científica (`GOVERNANCE.md`)](./GOVERNANCE.md) | [Metadados de Citação (`CITATION.cff`)](./CITATION.cff) | [Submissão e Auditoria (`CONTRIBUTING.md`)](./CONTRIBUTING.md) | [Segurança (`SECURITY.md`)](./SECURITY.md) | [Relatório Comparativo (PT-BR)](./reports/COMPARATIVE_REPORT_PT-BR.md) | [Comparative Report (EN ASD-STE100)](./reports/COMPARATIVE_REPORT_EN_STE100.md)
 
 **Protocolo de Avaliação de Extrapolação Hipotética e Rigor Factual em Modelos de Linguagem Grande (LLMs)**
 
 * **Autor e Mantenedor Principal:** Magno Fernando da Fonseca (MagnoCat Tecnologia, Brasil | ORCID: [0009-0001-8764-1091](https://orcid.org/0009-0001-8764-1091))
+* **DOI (Versão `v2.1.0`):** [10.5281/zenodo.25391094](https://doi.org/10.5281/zenodo.25391094) | **DOI (Versão Mais Recente):** [10.5281/zenodo.25391093](https://doi.org/10.5281/zenodo.25391093)
 * **Licenciamento Dual:** `Apache-2.0` (código-fonte `*.py` e suíte de testes) | `CC-BY-4.0` (`dataset_v2.json`, templates, especificações e relatórios)
 * **Hash SHA-256 Oficial (`dataset_v2.json`):** `638cb3f3c99d1e54b0cf83990ed753586b8a78d43b34e2ec2d78c64d77a48547`
 
@@ -219,4 +224,4 @@ HEEP-Bench v2.1.0 evaluates Large Language Models across two opposite capabiliti
 
 ### 3. Authorship and Licensing
 
-Magno Fernando da Fonseca (MagnoCat Tecnologia, ORCID: `0009-0001-8764-1091`) created and maintains HEEP-Bench. The Python source code uses the Apache License 2.0. The dataset, templates, and evaluation reports use the CC BY 4.0 license.
+Magno Fernando da Fonseca (MagnoCat Tecnologia, ORCID: `0009-0001-8764-1091`) created and maintains HEEP-Bench. The Zenodo DOI for release `v2.1.0` is `10.5281/zenodo.25391094` (concept DOI: `10.5281/zenodo.25391093`). The Python source code uses the Apache License 2.0. The dataset, templates, and evaluation reports use the CC BY 4.0 license.

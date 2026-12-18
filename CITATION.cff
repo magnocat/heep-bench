@@ -9,7 +9,15 @@ authors:
     country: "BR"
     orcid: "https://orcid.org/0009-0001-8764-1091"
 repository-code: "https://github.com/magnocat/heep-bench"
-url: "https://github.com/magnocat/heep-bench"
+url: "https://doi.org/10.5281/zenodo.25391093"
+doi: "10.5281/zenodo.25391094"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25391094"
+    description: "Zenodo DOI for HEEP-Bench v2.1.0"
+  - type: doi
+    value: "10.5281/zenodo.25391093"
+    description: "Zenodo concept DOI (always resolves to latest release)"
 license: Apache-2.0
 version: "2.1.0"
 date-released: "2026-12-18"

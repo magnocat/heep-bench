@@ -2,6 +2,7 @@
 
 **Projeto:** HEEP-Bench v2.1.0 (*Hypothetical Extrapolation Evaluation Protocol*)  
 **Autor e Mantenedor Principal:** Magno Fernando da Fonseca (MagnoCat Tecnologia, ORCID: [0009-0001-8764-1091](https://orcid.org/0009-0001-8764-1091))  
+**DOI Oficial (Zenodo):** [10.5281/zenodo.25391094](https://doi.org/10.5281/zenodo.25391094) (`v2.1.0`) | [10.5281/zenodo.25391093](https://doi.org/10.5281/zenodo.25391093) (Mais recente)  
 **Especificação Completa de Governança:** [GOVERNANCE.md](./GOVERNANCE.md) | **Metadados Oficiais de Citação:** [CITATION.cff](./CITATION.cff)
 
 ---
